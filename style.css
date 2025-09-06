@@ -63,7 +63,7 @@ body {
 }
 
 .inicio {
-    background: url('/img/inicio.jpg');
+    background: url('/img/inicio.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
